@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.2] - 2026-12-06
+
+- TAG: [v0.1.2][0.1.2t]
+- COVERAGE: 100.00% -- 32/32 lines in 2 files
+- BRANCH COVERAGE: 100.00% -- 2/2 branches in 2 files
+- 62.50% documented
+
+### Added
+
 - kettle-jem-template-20260720-005 - README Support & Community links now
   include RubyForum.
 - kettle-jem-template-20260726-001 - Projects now include YARD lint
@@ -80,8 +99,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -134,8 +151,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Restore the default ActiveRecord test bundle and its SQLite dependency lock.
 
-### Security
-
 ## [0.1.1] - 2026-02-03
 
 - TAG: [v0.1.1][0.1.1t]
@@ -155,7 +170,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - initial release
 
-[Unreleased]: https://github.com/galtzo-floss/simple_column-scopes/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/galtzo-floss/simple_column-scopes/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/galtzo-floss/simple_column-scopes/compare/v0.1.1...v0.1.2
+[0.1.2t]: https://github.com/galtzo-floss/simple_column-scopes/releases/tag/v0.1.2
 [0.1.1]: https://github.com/galtzo-floss/simple_column-scopes/compare/v0.1.0...v0.1.1
 [0.1.1t]: https://github.com/galtzo-floss/simple_column-scopes/releases/tag/v0.1.1
 [0.1.0]: https://github.com/galtzo-floss/simple_column-scopes/compare/f2bce9c56122527d5d035d9f4bc7f7d13a2f8b57...v0.1.0
