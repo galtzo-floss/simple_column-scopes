@@ -1218,8 +1218,8 @@ files:
   simple_column-scopes.gemspec:
     recipe: template_source_application_simple_column_scopes_gemspec
     action: write
-    dest_sha256: b40894005179abc1070536e7f2c42860cbdf6ad3e32614a22aa0016c7696be86
-    input_fingerprint: 79bc3285fa95745196e7b514a2da8e03a64b2b56870aa98ffc56707f2f12d9f3
+    dest_sha256: a322b1f333b3bafb850e970595961ebad8da3a2168af82ab5e3bc9994d9e4ae7
+    input_fingerprint: f8b47ae18610addc3dddefaf1c2472e7c9d5664eecce4b292efcb4efa2745d38
     template_sources:
     - gem.gemspec.example
   spec/README.md:

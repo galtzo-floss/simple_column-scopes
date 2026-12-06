@@ -12,13 +12,15 @@ gem_version =
     # See: https://github.com/simplecov-ruby/simplecov/issues/557#issuecomment-2630782358
     # See: https://github.com/panorama-ed/memo_wise/pull/397
     Module.new.tap { |mod| Kernel.load("#{__dir__}/lib/simple_column/scopes/version.rb", mod) }::SimpleColumn::Scopes::Version::VERSION
-  # The namesake namespace has a superclass. Directly requiring version.rb
-  # on legacy Ruby could define that namespace with the wrong superclass.
+  # The namesake namespace has a superclass, so version.rb is evaluated inside an anonymous
+  # module here as well: loading it at the top level would define it with the wrong superclass.
   else
-    require "anonymous_loader"
-    path = File.expand_path("lib/simple_column/scopes/version.rb", __dir__)
-    anonymous_namespace = AnonymousLoader.load(files: path)
-    anonymous_namespace::SimpleColumn::Scopes::Version::VERSION
+    # Ruby < 3.1: Kernel.load(path, module) is unavailable, but Module#module_eval with file
+    # metadata works on Ruby 2.2+. Anonymous loading matters beyond coverage: evaluating this
+    # gemspec (e.g. by bundler/setup in a subprocess) must not define top-level constants,
+    # which isolated-loading specs assert on.
+    version_path = "#{__dir__}/lib/simple_column/scopes/version.rb"
+    Module.new.tap { |mod| mod.module_eval(File.read(version_path), version_path, 1) }::SimpleColumn::Scopes::Version::VERSION
   end
 
 Gem::Specification.new do |spec|
